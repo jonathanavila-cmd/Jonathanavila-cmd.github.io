@@ -1,0 +1,616 @@
+/* ==========================================================================
+   VARIABLES DE COLOR Y TIPOGRAFÍA (PALETA JURÍDICA ELEGANTE)
+   ========================================================================== */
+:root {
+    --azul-marino: #0f1e36;
+    --azul-medio: #1b3156;
+    --dorado: #b8934b;
+    --dorado-claro: #d8bc7e;
+    --marfil: #f7f4ed;
+    --crema: #efe9dc;
+    --blanco: #ffffff;
+    --texto-oscuro: #242933;
+    --texto-suave: #525866;
+    --sombra-elegante: 0 10px 28px rgba(15, 30, 54, 0.12);
+    --fuente-titulos: 'Playfair Display', Georgia, serif;
+    --fuente-cuerpo: 'Lato', sans-serif;
+}
+
+/* ==========================================================================
+   CONFIGURACIÓN GENERAL
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fuente-cuerpo);
+    background-color: var(--marfil);
+    color: var(--texto-oscuro);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: var(--fuente-titulos);
+    color: var(--azul-marino);
+    letter-spacing: 0.4px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid var(--dorado);
+    display: inline-block;
+}
+
+h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* ==========================================================================
+   ENCABEZADO Y MENÚ DE NAVEGACIÓN
+   ========================================================================== */
+header {
+    background-color: var(--azul-marino);
+    border-bottom: 3px solid var(--dorado);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.85rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    text-decoration: none;
+    color: var(--blanco);
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: 1px;
+}
+
+/* Marco y movimiento sutil del logotipo */
+.logo img {
+    width: 52px;
+    height: 52px;
+    object-fit: cover;
+    border-radius: 50%;
+    padding: 2px;
+    background: var(--blanco);
+    border: 2px solid var(--dorado);
+    box-shadow: 0 0 0 2px var(--azul-marino), 0 0 0 4px var(--dorado-claro);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.logo:hover img {
+    transform: rotate(6deg) scale(1.08);
+    box-shadow: 0 0 14px rgba(216, 188, 126, 0.75);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+.nav-links a {
+    color: var(--marfil);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 700;
+    padding: 0.4rem 0.65rem;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--dorado-claro);
+    border-color: var(--dorado);
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* ==========================================================================
+   CONTENEDOR PRINCIPAL Y MARCOS DE SECCIÓN
+   ========================================================================== */
+main {
+    max-width: 1140px;
+    margin: 2.5rem auto;
+    padding: 0 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.75rem;
+}
+
+section {
+    background-color: var(--blanco);
+    padding: 2.5rem;
+    border-radius: 6px;
+    border: 1px solid var(--dorado);
+    /* Doble marco interior elegante */
+    outline: 1px solid rgba(184, 147, 75, 0.38);
+    outline-offset: -10px;
+    box-shadow: var(--sombra-elegante);
+}
+
+/* ==========================================================================
+   SECCIÓN PRINCIPAL CON ANIMACIÓN DE COLORES Y AUDIO (#inicio)
+   ========================================================================== */
+@keyframes animacionFondoJuridico {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.seccion-animada {
+    background: linear-gradient(135deg, #0f1e36, #1d355e, #263f6b, #142542);
+    background-size: 300% 300%;
+    animation: animacionFondoJuridico 12s ease infinite;
+    color: var(--marfil);
+    border: 2px solid var(--dorado);
+    outline: 1px solid rgba(216, 188, 126, 0.55);
+    outline-offset: -12px;
+}
+
+.seccion-animada h1 {
+    color: var(--dorado-claro);
+    font-size: 2.7rem;
+    margin-bottom: 0.75rem;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.seccion-animada h2 {
+    color: var(--blanco);
+    border-bottom-color: var(--dorado-claro);
+    margin-top: 1.2rem;
+}
+
+.slogan {
+    font-family: var(--fuente-titulos);
+    font-style: italic;
+    font-size: 1.3rem;
+    color: var(--blanco);
+    background: rgba(255, 255, 255, 0.07);
+    border-left: 4px solid var(--dorado-claro);
+    border-right: 4px solid var(--dorado-claro);
+    padding: 0.9rem 1.4rem;
+    margin: 1.2rem 0;
+}
+
+.audio-box {
+    margin-top: 1.5rem;
+    padding: 1.2rem 1.5rem;
+    background-color: rgba(15, 30, 54, 0.75);
+    border: 1px solid var(--dorado-claro);
+    border-radius: 6px;
+}
+
+.audio-box p {
+    margin-bottom: 0.65rem;
+    color: var(--dorado-claro);
+}
+
+.audio-box audio {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 30px;
+}
+
+/* ==========================================================================
+   TARJETAS DE CUESTIONAMIENTOS CON MARCO
+   ========================================================================== */
+.preguntas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.pregunta-card {
+    background-color: var(--marfil);
+    padding: 1.65rem;
+    border: 1px solid var(--dorado);
+    outline: 1px solid rgba(15, 30, 54, 0.15);
+    outline-offset: -6px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.pregunta-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(15, 30, 54, 0.16);
+    border-color: var(--azul-marino);
+}
+
+.pregunta-texto {
+    font-style: italic;
+    color: var(--texto-suave);
+    font-size: 0.98rem;
+}
+
+.enlace-asesoria {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--azul-marino);
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid var(--dorado);
+    padding-bottom: 2px;
+    align-self: flex-start;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.enlace-asesoria:hover {
+    color: var(--dorado);
+    transform: translateX(4px);
+}
+
+/* ==========================================================================
+   IMÁGENES CON MARCOS DE GALERÍA Y EFECTOS DE MOVIMIENTO
+   ========================================================================== */
+@keyframes flotarMarco {
+    0%, 100% {
+        transform: translateY(0px) scale(1);
+    }
+    50% {
+        transform: translateY(-7px) scale(1.015);
+    }
+}
+
+.img-derecho {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: 290px;
+    object-fit: cover;
+    margin: 1.5rem auto;
+
+    /* Marco triple tipo cuadro clásico */
+    padding: 8px;
+    background-color: var(--blanco);
+    border: 2px solid var(--dorado);
+    outline: 2px solid var(--azul-marino);
+    outline-offset: 4px;
+    border-radius: 3px;
+    box-shadow: 0 12px 26px rgba(15, 30, 54, 0.22);
+
+    /* Movimiento continuo suave */
+    animation: flotarMarco 5.5s ease-in-out infinite;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.45s ease,
+                filter 0.45s ease,
+                border-color 0.45s ease;
+}
+
+/* Efecto dinámico al pasar el cursor */
+.img-derecho:hover {
+    animation-play-state: paused;
+    transform: scale(1.04) rotate(-0.8deg);
+    border-color: var(--azul-marino);
+    box-shadow: 0 18px 36px rgba(184, 147, 75, 0.42);
+    filter: contrast(1.06) brightness(1.03);
+}
+
+/* ==========================================================================
+   PRINCIPIOS Y ÁREAS DE ESPECIALIDAD
+   ========================================================================== */
+.principios {
+    background-color: var(--crema);
+    padding: 1.5rem 2rem;
+    margin-top: 1.5rem;
+    border-left: 5px solid var(--dorado);
+    border-right: 1px solid var(--dorado);
+    border-top: 1px solid var(--dorado);
+    border-bottom: 1px solid var(--dorado);
+    border-radius: 4px;
+}
+
+.principios ul,
+.area-card ul {
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.principios li::marker,
+.area-card li::marker {
+    color: var(--dorado);
+}
+
+.areas-contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.area-card {
+    background-color: var(--marfil);
+    padding: 2rem;
+    border: 2px solid var(--dorado);
+    outline: 1px solid rgba(15, 30, 54, 0.2);
+    outline-offset: -8px;
+    border-radius: 5px;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.area-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(15, 30, 54, 0.16);
+}
+
+.area-card .img-derecho {
+    height: 230px;
+}
+
+/* ==========================================================================
+   MAPA DE UBICACIÓN CON MARCO
+   ========================================================================== */
+.mapa-contenedor {
+    margin-top: 1.25rem;
+    padding: 6px;
+    background-color: var(--blanco);
+    border: 2px solid var(--dorado);
+    outline: 2px solid var(--azul-marino);
+    outline-offset: 3px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.mapa-contenedor iframe {
+    display: block;
+    border: none;
+}
+
+/* ==========================================================================
+   FORMULARIO DE CONTACTO ELEGANTE
+   ========================================================================== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.25rem;
+    padding: 1.75rem;
+    background-color: var(--marfil);
+    border: 1px solid var(--dorado);
+    border-radius: 5px;
+}
+
+label {
+    font-weight: 700;
+    color: var(--azul-marino);
+    font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="datetime-local"],
+textarea {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    font-family: var(--fuente-cuerpo);
+    font-size: 1rem;
+    color: var(--texto-oscuro);
+    background-color: var(--blanco);
+    border: 1px solid #c9c1b2;
+    border-left: 3px solid var(--dorado);
+    border-radius: 4px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--azul-marino);
+    box-shadow: 0 0 0 3px rgba(184, 147, 75, 0.25);
+}
+
+fieldset {
+    border: 1px solid var(--dorado);
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+    background-color: var(--blanco);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.15rem;
+}
+
+legend {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    color: var(--azul-marino);
+    padding: 0 0.5rem;
+}
+
+fieldset label,
+label[for="terminos"] {
+    font-weight: 400;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    cursor: pointer;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: var(--azul-marino);
+    width: 16px;
+    height: 16px;
+}
+
+.botones {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+}
+
+.boton {
+    padding: 0.85rem 1.8rem;
+    font-family: var(--fuente-cuerpo);
+    font-weight: 700;
+    font-size: 0.98rem;
+    letter-spacing: 0.5px;
+    color: var(--blanco);
+    background-color: var(--azul-marino);
+    border: 2px solid var(--dorado);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.boton:hover {
+    background-color: var(--dorado);
+    color: var(--azul-marino);
+    transform: translateY(-2px);
+}
+
+.boton-limpiar {
+    background-color: transparent;
+    color: var(--azul-marino);
+    border-color: var(--azul-marino);
+}
+
+.boton-limpiar:hover {
+    background-color: var(--azul-marino);
+    color: var(--blanco);
+}
+
+/* ==========================================================================
+   PIE DE PÁGINA Y BARRA DE ICONOS
+   ========================================================================== */
+footer {
+    background-color: var(--azul-marino);
+    color: var(--marfil);
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    border-top: 4px solid var(--dorado);
+    margin-top: 3rem;
+}
+
+footer h3 {
+    color: var(--dorado-claro);
+    margin-bottom: 1.5rem;
+}
+
+.barra-iconos {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.icono-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    min-width: 88px;
+    padding: 0.75rem 0.65rem;
+    color: var(--marfil);
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--dorado);
+    border-radius: 6px;
+    font-size: 0.82rem;
+    transition: all 0.3s ease;
+}
+
+.icono-link:hover {
+    background-color: var(--dorado);
+    color: var(--azul-marino);
+    transform: translateY(-4px);
+}
+
+.icono-info {
+    border-width: 2px;
+    border-color: var(--dorado-claro);
+}
+
+footer hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--dorado), transparent);
+    margin: 1.5rem auto;
+    max-width: 800px;
+}
+
+.info-personal {
+    margin-bottom: 0.85rem;
+    font-size: 0.95rem;
+}
+
+.info-personal a {
+    color: var(--dorado-claro);
+    text-decoration: none;
+}
+
+.info-personal a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   DISEÑO RESPONSIVO (CELULARES Y TABLETS)
+   ========================================================================== */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    section {
+        padding: 1.65rem 1.25rem;
+        outline-offset: -6px;
+    }
+
+    .seccion-animada h1 {
+        font-size: 2rem;
+    }
+
+    .img-derecho {
+        height: 220px;
+    }
+}
